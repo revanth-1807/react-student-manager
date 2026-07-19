@@ -61,6 +61,7 @@ export default function Students() {
     }
     return(
         <div className='a'>
+            <h1>Student Management System</h1>
         <Add 
             add={handleAdd} 
             naame={naame} 
@@ -71,12 +72,18 @@ export default function Students() {
         {students.length>0? (
         <>
         <h1>Students</h1>
-        <input type='text' value={b} onChange={(e)=>setB(e.target.value)} />
-        <button type='submit' onClick={()=>{handleSearch()}}>go</button>
-        <button type='submit' onClick={()=>{handlereset()}}>reset</button>
+        <div className="search-row">
+            
+            <label htmlFor="branch-filter"><h4>Filter through Branch</h4></label>
+            <input id="branch-filter" type='text' value={b} onChange={(e)=>setB(e.target.value)} />
+            <div className="search-actions">
+                <button type='submit' onClick={()=>{handleSearch()}}>go</button>
+                <button className="new" type='submit' onClick={()=>{handlereset()}}>reset</button>
+            </div>
+        </div>
         <div className="container">
             {students.map((student)=>{
-                return (student.branch === b || b==null || b=="") ? (
+                return (b==null || b=="" || student.branch.toLowerCase() === b.toLowerCase()) ? (
                     <Students_card 
                         key={student.id} 
                         editid={eid===student.id} 
