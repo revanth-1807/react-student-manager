@@ -1,8 +1,10 @@
-export default function Add({add,name,setName,branch,setBranch}) {
+import '../App.css'
+
+export default function Add({add,naame,setNaame,braanch,setBraanch}) {
     return(
-        <div>
-            <input type='text' value={name} onChange={(e)=>setName(e.target.value)} /><br />
-            <input type='text' value={branch} onChange={(e)=>setBranch(e.target.value)} /><br />
+        <div class='b'>
+            <input type='text' value={naame} onChange={(e)=>setNaame(e.target.value)} /><br />
+            <input type='text' value={braanch} onChange={(e)=>setBraanch(e.target.value)} /><br />
             <button onClick={add}>add</button>
         </div>
     )

@@ -1,5 +1,5 @@
 .card {
-  border: 1px solid #ccc;
+  border: 1px solid #f8f2f2;
   border-radius: 4px;
   padding: 10px;
   margin: 14px;
@@ -13,4 +13,20 @@
     /* align-items: center;  */
     flex-wrap: wrap;
     /* min-height: 100vh; */
+}
+
+.a{
+  display: flex;
+    flex-direction:column;
+    justify-content: center; 
+    align-items: center; 
+    flex-wrap: wrap;
+}
+
+.b {
+  display: flex;
+    flex-direction:column;
+    justify-content: center; 
+    align-items: center; 
+    flex-wrap: wrap;
 }
